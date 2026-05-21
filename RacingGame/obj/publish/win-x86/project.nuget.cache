@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "m00vZ46qnYoh545gx9b9W4LCcQbPJQnEQ8BzdMSIjhVcIZGSPit8YVy1qY24YB0TWb2OcfchkjNnTI5m4QS+sQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Gustavo\\Desktop\\MeusJogos\\RacingGame\\RacingGame\\RacingGame.vbproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Gustavo\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x86\\5.0.1\\microsoft.netcore.app.runtime.win-x86.5.0.1.nupkg.sha512",
+    "C:\\Users\\Gustavo\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x86\\5.0.1\\microsoft.windowsdesktop.app.runtime.win-x86.5.0.1.nupkg.sha512",
+    "C:\\Users\\Gustavo\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x86\\5.0.1\\microsoft.aspnetcore.app.runtime.win-x86.5.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

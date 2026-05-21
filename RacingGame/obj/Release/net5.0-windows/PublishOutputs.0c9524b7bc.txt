@@ -1,0 +1,5 @@
+C:\Users\Gustavo\Desktop\RacingGame\RacingGame\bin\Release\net5.0-windows\publish\RacingGame.exe
+C:\Users\Gustavo\Desktop\RacingGame\RacingGame\bin\Release\net5.0-windows\publish\RacingGame.dll
+C:\Users\Gustavo\Desktop\RacingGame\RacingGame\bin\Release\net5.0-windows\publish\RacingGame.deps.json
+C:\Users\Gustavo\Desktop\RacingGame\RacingGame\bin\Release\net5.0-windows\publish\RacingGame.runtimeconfig.json
+C:\Users\Gustavo\Desktop\RacingGame\RacingGame\bin\Release\net5.0-windows\publish\RacingGame.pdb
